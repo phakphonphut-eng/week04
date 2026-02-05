@@ -5,13 +5,13 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-ยินดีต้อนรับสู่โปรเจกต์เว็บไซต์ Portfolio ส่วนตัวของ **Ekachai Kanya** เว็บไซต์นี้ถูกออกแบบด้วยดีไซน์ **Modern Premium Dark Mode** ที่เน้นความสวยงาม ทันสมัย และรองรับการแสดงผลบนทุกอุปกรณ์ (Responsive Design)
+ยินดีต้อนรับสู่โปรเจกต์เว็บไซต์ Portfolio ส่วนตัวของ **PHAKPHON PHUTRAKSA** เว็บไซต์นี้ถูกออกแบบด้วยดีไซน์ **Modern Premium Dark/Light Mode** ที่เน้นความสวยงาม ทันสมัย และรองรับการแสดงผลบนทุกอุปกรณ์ (Responsive Design)
 
 ---
 
 ## ✨ คุณสมบัติเด่น (Features)
 
-- 🎨 **Premium Dark UI**: ดีไซน์โทนสีดำตัดกับแสงนีออน ให้ความรู้สึกพรีเมียมและล้ำสมัย
+- 🎨 **Premium Dark/Light UI**: ดีไซน์โทนสีดำและสีขาวตัดกับแสงนีออน ให้ความรู้สึกพรีเมียมและล้ำสมัย
 - 🔮 **Glassmorphism**: เทคนิคการออกแบบพื้นหลังแบบกระจกเบลอเพิ่มมิติให้กับเว็บไซต์
 - 📱 **Fully Responsive**: รองรับการใช้งานทั้งบน Desktop, Tablet และ Mobile
 - ⚡ **Fast Performance**: โค้ด HTML/CSS ที่สะอาดและเบา โหลดไวไม่มีสะดุด
@@ -29,6 +29,10 @@ it464a-gitsample/
 │   ├── profile_pic.png      # 👤 รูปโปรไฟล์
 │   ├── project_thumbnail_1.png # 🖼️ รูปตัวอย่างโปรเจกต์ 1
 │   ├── project_thumbnail_2.png # 🖼️ รูปตัวอย่างโปรเจกต์ 2
+│   ├── project_thumbnail_3.png # 🖼️ รูปตัวอย่างโปรเจกต์ 3
+│   ├── project_thumbnail_4.png # 🖼️ รูปตัวอย่างโปรเจกต์ 4
+│   ├── project_thumbnail_5.png # 🖼️ รูปตัวอย่างโปรเจกต์ 5
+│   ├── project_thumbnail_6.png # 🖼️ รูปตัวอย่างโปรเจกต์ 6
 │   ├── github_deploy_ui.png    # 📘 รูปประกอบการ Deploy GitHub Pages
 │   └── cloudflare_deploy_ui.png # ☁️ รูปประกอบการ Deploy Cloudflare Pages
 ├── index.html               # 🏠 หน้าหลัก (Home) และ Hero Section
@@ -60,5 +64,5 @@ it464a-gitsample/
 ---
 
 <p align="center">
-    Made with ❤️ by Ekachai Kanya
+    Made with ❤️ by PHAKPHON PHUTRAKSA
 </p>

@@ -1,28 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deploy to Cloudflare Pages - Ekachai Kanya</title>
+    <title>Deploy to Cloudflare Pages - PHAKPHON PHUTRAKSA</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
+
 <body>
 
     <nav class="navbar">
-        <div class="logo">EK.</div>
+        <div class="logo">FOCUS.</div>
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
             <li><a href="deploy-cloudflare.html" class="active">Deploy</a></li>
+            <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
         </ul>
     </nav>
 
     <div class="guide-content">
         <div class="guide-nav">
-             <a href="deploy-github.html" class="btn" style="background: transparent; border: 1px solid var(--accent-color);">GitHub Pages</a>
-             <a href="deploy-cloudflare.html" class="btn">Cloudflare Pages</a>
+            <a href="deploy-github.html" class="btn"
+                style="background: transparent; border: 1px solid var(--accent-color); color: var(--text-color);">GitHub
+                Pages</a>
+            <a href="deploy-cloudflare.html" class="btn">Cloudflare Pages</a>
         </div>
 
         <h1>Deploy to Cloudflare Pages</h1>
@@ -37,26 +43,61 @@
 
         <div class="guide-step">
             <h3>Step 2: Select Repository</h3>
-            <p>Authorize Cloudflare to access your GitHub account and select your repository (e.g., <code>it464a-gitsample</code>).</p>
+            <p>Authorize Cloudflare to access your GitHub account and select your repository (e.g.,
+                <code>it464a-gitsample</code>).</p>
         </div>
 
         <div class="guide-step">
             <h3>Step 3: Configure Builds</h3>
-            <p>Set the <strong>Project Name</strong> (this will be your subdomain). For <strong>Framework preset</strong>, leave it as "None" for a static HTML site.</p>
+            <p>Set the <strong>Project Name</strong> (this will be your subdomain). For <strong>Framework
+                    preset</strong>, leave it as "None" for a static HTML site.</p>
         </div>
 
         <div class="guide-step">
             <h3>Step 4: Deploy</h3>
             <p>Click <strong>Save and Deploy</strong>. Cloudflare will build and deploy your site in seconds.</p>
-             <div class="code-block">https://your-project.pages.dev</div>
+            <div class="code-block">https://your-project.pages.dev</div>
         </div>
 
     </div>
 
     <footer>
-        <p>&copy; 2026 Ekachai Kanya. All rights reserved.</p>
-        <p>ekachai.k@bu.ac.th</p>
+        <p><strong>PHAKPHON PHUTRAKSA</strong> (1650707522)</p>
+        <p>Date: วันพฤหัสบดี, 5 กุมภาพันธ์ 2569</p>
+        <p>&copy; 2026 Phakphon Phutraksa. All rights reserved.</p>
+        <p>phakphon.phut@bu.ac.th</p>
     </footer>
 
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = toggleBtn.querySelector('i');
+
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            body.setAttribute('data-theme', savedTheme);
+            updateIcon(savedTheme);
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateIcon(newTheme);
+        });
+
+        function updateIcon(theme) {
+            if (theme === 'light') {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        }
+    </script>
+
 </body>
+
 </html>
